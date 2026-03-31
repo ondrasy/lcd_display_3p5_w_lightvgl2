@@ -293,10 +293,10 @@ pub unsafe extern "C" fn touch_read_cb(
     let d = unsafe { data.as_mut().unwrap() };
 
     unsafe {
-      //  d.point.x = TOUCH_STATE.x;
-      //  d.point.y = TOUCH_STATE.y;
-      d.point.x = -10;
-      d.point.y = 540;
+        d.point.x = TOUCH_STATE.x;
+        d.point.y = TOUCH_STATE.y;
+      //d.point.x = -10;
+      //d.point.y = 540;
 
         d.state = if TOUCH_STATE.pressed {
             lvs::lv_indev_state_t_LV_INDEV_STATE_PRESSED

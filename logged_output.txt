@@ -1,0 +1,27 @@
+0.001480 [INFO ] Hello World! (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:461)
+0.002790 [INFO ] LightVGL initialized! Version: 9.5.0 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:471)
+2.544156 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_obj_create: begin lv_obj.c:237
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+2.548180 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_obj_create: begin lv_obj.c:237
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+2.552007 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_obj_create: begin lv_obj.c:237
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+2.555786 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_obj_create: begin lv_obj.c:237
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+2.569976 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_button_create: begin lv_button.c:51
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+2.582115 [INFO ] LVGL: [Info]	(0.000, +0)	 lv_label_create: begin lv_label.c:121
+ (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:277)
+6.525492 [DEBUG] touch_read cb pressed:1 at x:45, y:55 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+7.005460 [DEBUG] touch_read cb pressed:1 at x:50, y:50 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+7.045471 [DEBUG] touch_read cb pressed:1 at x:50, y:49 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+7.485931 [DEBUG] touch_read cb pressed:1 at x:60, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+7.925474 [DEBUG] touch_read cb pressed:1 at x:110, y:148 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+7.965468 [DEBUG] touch_read cb pressed:1 at x:110, y:148 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+8.965480 [DEBUG] touch_read cb pressed:1 at x:47, y:60 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.446352 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.485475 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.525508 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.565524 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.605917 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
+9.645471 [DEBUG] touch_read cb pressed:1 at x:64, y:48 (lcd_display_3p5_w_lightvgl2 lcd_display_3p5_w_lightvgl2/src/main.rs:311)
